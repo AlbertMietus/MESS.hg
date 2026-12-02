@@ -52,18 +52,19 @@ whereas the (European, Systems) V-model explicitly states that the (V-) model ha
 schooled in waterfall, you think in phases too. With waterfall, “higher” implies “earlier” too. Unlike for a systems
 architect trained in the V-model, where “higher” only implies “more abstract” and possibly more important.
 |BR|
-Finally, when you embrace Lean, Agile, and possibly Scrum, those old big phases are old-school. Now “earlier” is driven
-by business importance.
+Finally, when you embrace Lean, Agile, and possibly Scrum, those old big phases are old-school. Nowadays “earlier” is
+mostly driven by business importance.
 
-Still, it’s important to recognize those differences. Not to start a debate, but to listen to the intent. Are we talking
-about an important, but low-level, technical detail? Or does it have a major business impact?
-When you’re talking with an architect working on a US web application, while you are involved in a major, EU-based
-embedded system, there is a big chance you’re not aligned! But don’t gamble on it. Just ask!
+
+It’s important to recognise those differences. When you work in an EU-based embedded-systems industry and discuss
+‘architecture’ with a US-based architect working on a web application, there is a high risk of not being aligned. You’re
+simply not playing in the same league; it will never be a fair playing field.
 |BR|
-Because, when you are not playing in the same league, it’s never a fair playing field, anyhow!
+Still, an architect should be able to bridge that gap.
 
-To become a genuine architect, you should know, but don’t debate, those differences. When you know and act accordingly, you
-can deliver. That’s my style of architecture: clearing the fog.
+Remember, it doesn't matter which school you belong to; a genuine architect should lead and give your teams a clear
+path. That effectively leads from business needs to technical solutions. Usually, it involves big, high-level, important
+decisions; it's fun when you can share your technical skills, and sometimes you simply have to remove some fog.
 
 
 ------------------
@@ -73,3 +74,4 @@ can deliver. That’s my style of architecture: clearing the fog.
 
 
 ..  LocalWords:  TechFluencer V-Modell Modell supercar
+
