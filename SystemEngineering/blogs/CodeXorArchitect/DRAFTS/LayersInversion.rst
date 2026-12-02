@@ -49,22 +49,22 @@ low-level decisions, but they form a continuum --- not two separate phases.
 
 Here, I see the influence of different schools. The (software-only, US) waterfall model represents a time ordering,
 whereas the (European, Systems) V-model explicitly states that the (V-) model has **no** time/order.  When you are
-schooled in waterfall, you think in phases too. With waterfall, “higher” implies “earlier” too. Unlike for a systems
-architect trained in the V-model, where “higher” only implies “more abstract” and possibly more important.
+schooled in waterfall, you think in phases too. With waterfall, “higher” implies “earlier” too. But for a systems
+architect trained in the V-model, “higher” only means “more abstract” and possibly more important.
 |BR|
 Finally, when you embrace Lean, Agile, and possibly Scrum, those old big phases are old-school. Nowadays “earlier” is
 mostly driven by business importance.
 
 
 It’s important to recognise those differences. When you work in an EU-based embedded-systems industry and discuss
-‘architecture’ with a US-based architect working on a web application, there is a high risk of not being aligned. You’re
-simply not playing in the same league; it will never be a fair playing field.
+‘architecture’ with a US-based architect working on a web application, the risk of being misaligned is high.
 |BR|
 Still, an architect should be able to bridge that gap.
 
 Remember, it doesn't matter which school you belong to; a genuine architect should lead and give your teams a clear
-path. That effectively leads from business needs to technical solutions. Usually, it involves big, high-level, important
-decisions; it's fun when you can share your technical skills, and sometimes you simply have to remove some fog.
+path. One that effectively leads from business needs to technical solutions. Usually, it involves big, high-level,
+“important” decisions; it's fun when you can share your technical skills, and sometimes your job is to remove some fog
+--- that is important too!
 
 
 ------------------
