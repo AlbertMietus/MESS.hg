@@ -23,8 +23,8 @@ Layers Inversion
    The confusion is basically: What is the order of ‘design’ versus ‘architecture’?
 
    When someone is trained in one system, and somebody else in another, effective collaboration is hard. So, again, it's
-   time to clear the fog. Let’s study the layers to reconcile the differences. [[As an architect, I feel responsible for
-   deciphering.]] 
+   time to clear the fog. Let’s study the layers to reconcile the differences.  As an architect, I feel responsible for
+   deciphering.
 
 The classic (German) ‘V-Modell’ ---with a background in systems engineering--- has 3 layers; from bottom to top:
 Implementation, Design and Architecture.  Several derivations exist, like a “business” layer on top and the software
@@ -33,7 +33,7 @@ is a big improvement from the older (US) “Waterfall” model.
 |BR|
 The model is clear: the architecture layer comes above the design layer!
 
-But, we can also argue for inversion of the layers, placing “design” above “architecture”.
+But we can also argue for inversion of the layers, placing “design” above “architecture”.
 |BR|
 In the web world, or more generally when the look & feel are valuable for the business, the term ‘design’ often refers
 to things like ‘UX/UI design’. ‘Architecture’ is then seen as a technical detail.  This kind of “design” is more
@@ -62,7 +62,7 @@ Still, an architect should be able to bridge that gap.
 
 Remember, it doesn't matter which school you belong to: a genuine architect should lead and give teams a clear path. One
 that efficiently leads from business needs to technical solutions. It involves making high-level decisions; sometimes
-you may shine with your technical skills. And at times, fog-fighting is your job.
+you may shine with your technical skills. And at times, fog-fighting is your job!
 
 
 ------------------
