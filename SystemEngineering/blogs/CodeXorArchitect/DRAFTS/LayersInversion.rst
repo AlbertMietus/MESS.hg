@@ -23,17 +23,17 @@ Layers Inversion
    The confusion is basically: What is the order of ‘design’ versus ‘architecture’?
 
    When someone is trained in one system, and somebody else in another, effective collaboration is hard. So, again, it's
-   time to clear the fog. It isn’t about the best; it's about teamwork. As an architect, I feel responsible for
-   deciphering.
+   time to clear the fog. Let’s study the layers to reconcile the differences. [[As an architect, I feel responsible for
+   deciphering.]] 
 
 The classic (German) ‘V-Modell’ ---with a background in systems engineering--- has 3 layers; from bottom to top:
 Implementation, Design and Architecture.  Several derivations exist, like a “business” layer on top and the software
 V-model. Notice that the key of the V-model is the upward-bent “Integration and Test” aspect --- not the layers. That
 is a big improvement from the older (US) “Waterfall” model.
 |BR|
-So, the architecture layer comes above the design layer.
+The model is clear: the architecture layer comes above the design layer!
 
-We can also argue for inversion of the layers, placing “design” above “architecture”.
+But, we can also argue for inversion of the layers, placing “design” above “architecture”.
 |BR|
 In the web world, or more generally when the look & feel are valuable for the business, the term ‘design’ often refers
 to things like ‘UX/UI design’. ‘Architecture’ is then seen as a technical detail.  This kind of “design” is more
@@ -47,9 +47,9 @@ are basically the same.  However, he makes a small but important remark. He says
 decisions, but they form a continuum --- not two separate phases.
 
 Here, I see the influence of different schools. The (software-only, US) waterfall model represents a time ordering,
-whereas the (European, Systems) V-model explicitly states that the (V-)model has **no** time/order.  When you are
-schooled in waterfall, you think in phases too. With waterfall, “higher” implies “earlier” too. But for a systems
-architect trained in the V-model, “higher” only means “more abstract”, and possibly more important.
+whereas the (European, Systems) V-model explicitly states that the model has **no** time/order.  When you are schooled
+in waterfall, you think in phases too. With waterfall, “higher” implies “earlier” too. But for a systems architect
+trained in the V-model, “higher” only means “more abstract” ---and possibly more important.
 |BR|
 Finally, when you embrace Lean, Agile, or Scrum, those old big phases are old-school. Nowadays “earlier” is mostly
 driven by business importance.
