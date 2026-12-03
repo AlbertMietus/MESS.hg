@@ -27,9 +27,8 @@ Layers Inversion
    deciphering.
 
 The classic (German) ‘V-Modell’ ---with a background in systems engineering--- has 3 layers; from bottom to top:
-Implementation, Design and Architecture.  Several derivations exist, like a “business” layer on top and the software
-V-model. Notice that the key of the V-model is the upward-bent “Integration and Test” aspect --- not the layers. That
-is a big improvement from the older (US) “Waterfall” model.
+Implementation, Design and Architecture. Several derivations exist, like a business layer on top and the software
+V-model.  With a test aspect for every layer,  it’s a big improvement over the older (US) “Waterfall” model.
 |BR|
 The model is clear: the architecture layer comes above the design layer!
 
