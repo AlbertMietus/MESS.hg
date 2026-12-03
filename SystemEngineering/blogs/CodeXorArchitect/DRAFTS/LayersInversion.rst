@@ -28,7 +28,7 @@ Layers Inversion
 
 The classic (German) ‘V-Modell’ ---with a background in systems engineering--- has 3 layers; from bottom to top:
 Implementation, Design and Architecture. Sometimes an extra “business” layer is added on top. Several derivations exist,
-like the software V-model. Notice that the key of the V-model(s) is the upward-bent “Integration-and-Test” aspect ---
+like the software V-model. Notice that the key of the V-models is the upward-bent “Integration-and-Test” aspect ---
 not the layers. That is a big improvement from the older (US) “Waterfall” model.
 |BR|
 In short, “architecture” comes above “design” in the V-model.
@@ -41,7 +41,7 @@ detail to implement that.
 This kind of “design” is more conceptual. Then ‘design’ is used as in, “admiring the *design* of a supercar”.
 |BR|
 Usually, that car is then crafted with the V-model, which puts architecture above design again --- I warned you, it’s
-complicated ...
+complicated...
 
 The authority-bearing Uncle Bob (Martin) even combines the two layers. He argues that (software) “architecture” and
 “design” are basically the same.  However, he makes a small but important remark. He says there are high-level and
@@ -56,15 +56,15 @@ Finally, when you embrace Lean, Agile, and possibly Scrum, those old big phases 
 mostly driven by business importance.
 
 
-It’s important to recognise those differences. When you work in an EU-based embedded-systems industry and discuss
+It’s important to recognise those differences. When you work in an European-based embedded-systems industry and discuss
 ‘architecture’ with a US-based architect working on a web application, the risk of being misaligned is high.
 |BR|
 Still, an architect should be able to bridge that gap.
 
-Remember, it doesn't matter which school you belong to; a genuine architect should lead and give your teams a clear
-path. One that effectively leads from business needs to technical solutions. Usually, it involves big, high-level,
-“important” decisions; it's fun when you can share your technical skills, and sometimes your job is to remove some fog
---- that is important too!
+Remember, it doesn't matter which school you belong to; a genuine architect should lead, giving the teams a clear
+path. One that leads from business needs to technical solutions. Typically, it involves high-level, “important”
+decisions; sometimes you shine with your technical skills; and once in a while removing some fog is most important.
+
 
 
 ------------------
