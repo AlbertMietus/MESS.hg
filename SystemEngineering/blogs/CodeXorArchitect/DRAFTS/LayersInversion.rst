@@ -3,13 +3,12 @@
 .. image:: images/LayersInversion.png
    :width: 100%
 
-
 .. _layers-inversion:
 
 Layers Inversion
 ================
 
-.. post::
+.. post:: 4/Dec 2026
    :tags: CodeXorArchitect
    :category: LinkedIn-Post
 
@@ -20,7 +19,7 @@ Layers Inversion
    ‘architecture’ is* --- but **it isn't**! There are many interpretations, and it may even depend on your geopolitical
    background and whether you're schooled in the ‘V-model’.
    |BR|
-   The confusion: The order of the ‘design’ & ‘architecture’ layers.
+   The confusion: The order of the design and architecture layers.
 
    When someone is trained in one system, and somebody else in another, effective collaboration is hard. Again, it's
    time to clear the fog. Let’s study the layers to reconcile the differences.  As an architect, I feel responsible for
@@ -35,7 +34,7 @@ The model is clear: the architecture layer comes above the design layer!
 But we can also argue for inversion of the layers, placing “design” above “architecture”.
 |BR|
 In the web world, or more generally when the look & feel are valuable for the business, the term ‘design’ often refers
-to things like ‘UX/UI design’. ‘Architecture’ is then seen as a technical detail.  This kind of “design” is more
+to things like ‘UX/UI design’. ‘Architecture’ is then seen as a technical detail.  This kind of design is more
 conceptual. Then ‘design’ is used as in, “admiring the *design* of a supercar”.
 |BR|
 That car is then crafted with the V-model, which puts architecture above design again --- I warned you, it’s
@@ -46,8 +45,8 @@ The authority-bearing Uncle Bob combines the two layers.
 He argues that software “architecture” and “design” are basically the same.  However, he makes an important remark. He
 says there are high-level and low-level decisions, but they form a continuum --- not two separate phases.
 
-Here, I see the influence of different schools. The (software-only, US) Waterfall model represents a time ordering,
-whereas the (EU, Systems) V-model explicitly states that the model has **no** time/order.  When schooled
+Here, I see the influence of different schools. The (software-only/US) Waterfall model represents a time ordering,
+whereas the (Systems/EU) V-model explicitly states that the model has **no** time/order.  When schooled
 in waterfall, you think in phases too. With waterfall, “higher” implies “earlier”. But for a systems architect
 trained in the V-model, “higher” only means “more abstract” ---close to the business.
 |BR|
