@@ -7,6 +7,7 @@ These are short English, technical, opinion-based ‘posts’ for LinkedIn --- a
 
 .. toctree::
    :glob:
+   :reversed:
 
    [0-9].*
    [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].*

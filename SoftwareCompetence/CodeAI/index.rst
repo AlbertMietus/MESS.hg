@@ -51,6 +51,7 @@ Scenery Sketching:: CodeAI
 .. toctree::
    :glob:
    :titlesonly:
+   :reversed:
 
    [0-9][0-9]*
    [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].*
