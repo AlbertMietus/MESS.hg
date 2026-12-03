@@ -12,7 +12,7 @@ Layers Inversion
    :tags: CodeXorArchitect
    :category: LinkedIn-Post
 
-   :reading-time:	ToDo
+   :reading-time:	1min56
    :LinkedIn: 		ToDo
 
    When an embedded-systems architect is responsible for (software) architecture, it should be clear *what
