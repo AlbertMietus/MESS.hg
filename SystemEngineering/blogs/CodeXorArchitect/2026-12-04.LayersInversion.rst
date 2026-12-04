@@ -13,9 +13,10 @@ Layers Inversion
    :category: LinkedIn-Post
 
    :reading-time:	1min56
-   :LinkedIn: 		ToDo
+   :LinkedIn:       https://lnkd.in/p/ebTc-fxg
 
-   When an embedded-systems architect is responsible for (software) architecture, it should be clear *what
+
+   When an embedded-systems architect is responsible for the (software) architecture, it should be clear *what
    ‘architecture’ is* --- but **it isn't**! There are many interpretations, and it may even depend on your geopolitical
    background and whether you're schooled in the ‘V-model’.
    |BR|
@@ -62,12 +63,11 @@ Remember, it doesn't matter which school you belong to: a genuine architect shou
 that efficiently leads from business needs to technical solutions. It involves making high-level decisions; sometimes
 you shine with technical skills. And at times, fog-fighting is your job!
 
-
 ------------------
 
 
 #CodeXorArchitect --- Your #TechFluencer
-
+Please like or reply to this article (on LinkedIn a/o ‘MESS’) if you’d like to read more.
 
 ..  LocalWords:  TechFluencer V-Modell Modell supercar
 
